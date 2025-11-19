@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Lusso Detailing by Alex - Premium Auto Detailing în Deva</title>
+    <link rel="icon" type="image/x-icon" href="images/logoBuse.jpg">
+    
+    <!-- SEO Meta -->
+    <meta name="description" content="Lusso Detailing by Alex oferă servicii premium de detailing auto în Deva: corecție lac, protecție ceramică, PPF, detailing interior și exterior, recondiționare faruri și îngrijire completă.">
+    <meta name="keywords" content="Lusso Detailing by Alex, detailing Deva, corecție lac, protecție ceramică, PPF, folie protecție, detailing interior, detailing exterior, recondiționare faruri, Hunedoara">
+    <meta name="author" content="Lusso Detailing by Alex">
+    <link rel="canonical" href="https://lusso-detailing-by-alex.ro/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Lusso Detailing by Alex - Premium Auto Detailing în Deva">
+    <meta property="og:description" content="Detailing premium în Deva: protecție ceramică, PPF, corecție lac, detailing interior & exterior. Detaliile fac diferența.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://i.ibb.co/tpswfvr9/hero1.jpg">
+    <meta property="og:url" content="https://lusso-detailing-by-alex.ro/">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper (pentru carusel galerie) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <style>
+        /* RESET & BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --gold-soft: rgba(212,175,55,0.2);
+            --black: #050608;
+            --dark: #0c0f14;
+            --dark-soft: #151821;
+            --gray: #bfc3cf;
+            --white: #ffffff;
+            --danger: #ff4f4f;
+            --transition: 0.3s ease;
+            --radius: 16px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #151821 0, #050608 55%);
+            color: var(--gray);
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        /* PREMIUM SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050608;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, var(--gold), #8f6b1f);
+            border-radius: 5px;
+        }
+
+        /* PRELOADER */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            background: #050608;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+
+        .preloader-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .preloader-logo {
+            height: 64px;
+            width: 64px;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.18);
+            padding: 4px;
+            background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.18), transparent 55%);
+        }
+
+        .preloader-logo img {
+            width: 100%;
+            height: 100%;
+            border-radius: inherit;
+            object-fit: cover;
+        }
+
+        .preloader-spinner {
+            width: 52px;
+            height: 52px;
+            border-radius: 999px;
+            border: 3px solid rgba(212,175,55,0.18);
+            border-top-color: var(--gold);
+            animation: spin 1s linear infinite;
+        }
+
+        .preloader-text {
+            font-size: 0.78rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #d3d6e2;
+            opacity: 0.85;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* CONTAINERS & SECTIONS */
+        section {
+            padding: 6rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.6rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+
+        .section-title p {
+            margin-top: 1.5rem;
+            max-width: 600px;
+            margin-inline: auto;
+            color: #d5d7e0;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            border: 1px solid var(--gold-soft);
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--gold);
+            background: rgba(5, 6, 8, 0.8);
+        }
+
+        /* HEADER / NAVBAR */
+        header {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            transition: var(--transition);
+            background: linear-gradient(to bottom, rgba(5,6,8,0.96), rgba(5,6,8,0.7));
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid transparent;
+        }
+
+        header.scrolled {
+            background: rgba(5,6,8,0.98);
+            border-bottom-color: rgba(255,255,255,0.06);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.8rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .logo {
+            height: 52px;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.22), transparent 55%);
+            padding: 2px;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .brand-text span:first-child {
+            color: var(--white);
+            font-weight: 600;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .brand-text span:last-child {
+            color: var(--gold);
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            font-size: 0.9rem;
+        }
+
+        .nav-links li a {
+            position: relative;
+            color: var(--gray);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links li a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-links li a:hover,
+        .nav-links li a.active-link {
+            color: var(--white);
+        }
+
+        .nav-links li a:hover::after,
+        .nav-links li a.active-link::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.55rem 1.3rem;
+            border-radius: 999px;
+            border: 1px solid var(--gold-soft);
+            text-decoration: none;
+            font-size: 0.85rem;
+            color: var(--gold);
+            background: radial-gradient(circle at top, rgba(212,175,55,0.25), rgba(5,6,8,0.95));
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-cta span:last-child {
+            font-size: 1rem;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 0 18px rgba(212,175,55,0.6);
+        }
+
+        /* HAMBURGER */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 24px;
+            height: 2.5px;
+            background: var(--gold);
+            border-radius: 999px;
+            transition: var(--transition);
+        }
+
+        .menu-toggle.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 5rem;
+            overflow: hidden;
+        }
+
+        .hero-slider {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.4s ease-in-out;
+        }
+
+        .hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1.05);
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top, rgba(0,0,0,0.1), rgba(0,0,0,0.9));
+            z-index: -1;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 720px;
+            padding: 0 1.5rem;
+            animation: fadeUp 1.3s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--gold-soft);
+            color: var(--gold);
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            background: rgba(5,6,8,0.8);
+        }
+
+        .hero-kicker span:last-child {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: #22c55e;
+            box-shadow: 0 0 8px #22c55e;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: clamp(2.7rem, 5vw, 3.8rem);
+            letter-spacing: 3px;
+            margin-bottom: 0.7rem;
+        }
+
+        .hero h1 .gold {
+            color: var(--gold);
+        }
+
+        .hero-subtitle {
+            font-size: 1.05rem;
+            color: #dde1f0;
+            margin-bottom: 2rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.9rem 2.6rem;
+            border-radius: 999px;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--gold), #f3d37a);
+            box-shadow: 0 0 22px rgba(212,175,55,0.6);
+            color: #2b2107;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px) scale(1.01);
+            box-shadow: 0 0 30px rgba(212,175,55,0.85);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.9rem;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(5,6,8,0.85);
+            color: var(--gray);
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .btn-secondary:hover {
+            border-color: rgba(255,255,255,0.25);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .hero-meta {
+            margin-top: 2.4rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.6rem;
+            font-size: 0.85rem;
+            color: #d2d4df;
+        }
+
+        .hero-meta-item span:first-child {
+            color: var(--gold);
+            font-weight: 600;
+            margin-right: 0.3rem;
+        }
+
+        /* ABOUT */
+        .about {
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .about-card {
+            background: radial-gradient(circle at top left, rgba(212,175,55,0.08), #0b0d13);
+            border-radius: var(--radius);
+            padding: 2.3rem;
+            border: 1px solid rgba(255,255,255,0.03);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.7);
+        }
+
+        .about-card h3 {
+            color: var(--white);
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-card p {
+            margin-bottom: 1rem;
+            font-size: 0.98rem;
+            color: #d2d5e0;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1.3rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.7rem;
+        }
+
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: radial-gradient(circle at 20% 20%, var(--gold), #8b651f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--black);
+            font-size: 1.1rem;
+            box-shadow: 0 0 15px rgba(212,175,55,0.7);
+        }
+
+        .feature strong {
+            color: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .feature p {
+            font-size: 0.85rem;
+            color: #d4d7e2;
+        }
+
+        .about-media {
+            position: relative;
+        }
+
+        .about-main-img {
+            width: 100%;
+            border-radius: var(--radius);
+            border: 1px solid rgba(255,255,255,0.06);
+            box-shadow: 0 25px 55px rgba(0,0,0,0.85);
+            object-fit: cover;
+            max-height: 360px;
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: -14px;
+            left: 12px;
+            padding: 0.7rem 1.2rem;
+            border-radius: 999px;
+            background: rgba(5,6,8,0.92);
+            border: 1px solid var(--gold-soft);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.8rem;
+        }
+
+        .about-badge span:first-child {
+            width: 20px;
+            height: 20px;
+            border-radius: 999px;
+            background: radial-gradient(circle at 20% 20%, var(--gold), #8b651f);
+        }
+
+        /* SERVICES */
+        .services {
+            background: radial-gradient(circle at top, #161827 0, #050608 60%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+        }
+
+        /* 3 coloane pe desktop */
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, #0b0d13, #050608);
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.04);
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.6s ease, opacity 0.6s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .service-image-wrap {
+            position: relative;
+            overflow: hidden;
+            height: 210px;
+        }
+
+        .service-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .service-card:hover .service-image-wrap img {
+            transform: scale(1.08);
+        }
+
+        .service-tag {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            background: rgba(0,0,0,0.75);
+            color: var(--gold);
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .service-content {
+            padding: 1.8rem 1.6rem 1.7rem;
+        }
+
+        .service-content h3 {
+            color: var(--white);
+            font-size: 1.15rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .service-content p {
+            font-size: 0.9rem;
+            color: #d5d8e3;
+            margin-bottom: 1rem;
+        }
+
+        .service-content ul {
+            list-style: none;
+            font-size: 0.85rem;
+            color: #c8cbda;
+        }
+
+        .service-content ul li {
+            position: relative;
+            padding-left: 1rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .service-content ul li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            top: -2px;
+            color: var(--gold);
+        }
+
+        /* PACKAGES */
+        .packages {
+            background: #050608;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .package-card {
+            background: radial-gradient(circle at top left, rgba(212,175,55,0.12), #050608);
+            border-radius: var(--radius);
+            padding: 2.2rem 1.8rem 2.1rem;
+            border: 1px solid rgba(255,255,255,0.06);
+            text-align: left;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.6s ease, opacity 0.6s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .package-card.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .package-card.featured {
+            border-color: var(--gold-soft);
+            box-shadow: 0 0 26px rgba(212,175,55,0.3);
+            position: relative;
+        }
+
+        .package-label {
+            position: absolute;
+            top: 14px;
+            right: 18px;
+            padding: 0.25rem 0.8rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            color: #1b1304;
+            background: linear-gradient(135deg, var(--gold), #f4d47f);
+            font-weight: 600;
+        }
+
+        .package-card h3 {
+            color: var(--white);
+            font-size: 1.3rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .package-subtitle {
+            font-size: 0.8rem;
+            color: #d0d3e0;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .package-price {
+            font-size: 1.4rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .package-price span {
+            font-size: 0.8rem;
+            color: #d0d2df;
+            font-weight: 400;
+        }
+
+        .package-info {
+            font-size: 0.85rem;
+            margin-bottom: 1.2rem;
+            color: #d7d9e4;
+        }
+
+        .package-card ul {
+            list-style: none;
+            margin-bottom: 1.4rem;
+            font-size: 0.85rem;
+            color: #cfd2e0;
+        }
+
+        .package-card ul li {
+            margin-bottom: 0.45rem;
+        }
+
+        .package-card ul li span {
+            color: var(--gold);
+            margin-right: 0.45rem;
+        }
+
+        .package-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.65rem 1.4rem;
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.18);
+            color: var(--gray);
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .package-cta:hover {
+            border-color: var(--gold);
+            color: var(--white);
+        }
+
+        /* GALLERY - CAROUSEL */
+        .gallery {
+            background: radial-gradient(circle at top, #191b2a 0, #050608 60%);
+        }
+
+        .gallery-carousel {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery .swiper {
+            padding: 0.5rem 0 3rem;
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            cursor: pointer;
+            height: 260px;
+            border: 1px solid rgba(255,255,255,0.06);
+            transform: translateY(18px);
+            opacity: 0;
+            transition: transform 0.6s ease, opacity 0.6s ease;
+            max-width: 380px;
+            width: 100%;
+        }
+
+        .gallery-item.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(5,6,8,0.9), transparent 55%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1rem;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay span {
+            color: var(--white);
+            font-size: 0.9rem;
+        }
+
+        .swiper-button-prev,
+        .swiper-button-next {
+            color: var(--gold);
+        }
+
+        .swiper-pagination-bullet {
+            background: rgba(255,255,255,0.4);
+        }
+
+        .swiper-pagination-bullet-active {
+            background: var(--gold);
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            background: #050608;
+        }
+
+        .testimonials-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            text-align: center;
+            transform: translateY(25px);
+            opacity: 0;
+            transition: transform 0.6s ease, opacity 0.6s ease;
+        }
+
+        .testimonial.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #d7d9e5;
+            margin-bottom: 1.7rem;
+        }
+
+        .testimonial-author h4 {
+            color: var(--white);
+            margin-bottom: 0.1rem;
+        }
+
+        .testimonial-author p {
+            font-size: 0.85rem;
+            color: #b8bbcd;
+        }
+
+        /* CONTACT */
+.contact {
+    background: radial-gradient(circle at top, #181a27 0, #050608 60%);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+    gap: 2.5rem;
+    align-items: stretch; /* 🔥 important — cardurile devin egale */
+}
+
+/* Am uniformizat paddingul la 2rem pentru ambele carduri */
+.contact-info-card,
+.contact-map-card {
+    background: radial-gradient(circle at top left, rgba(212,175,55,0.12), #050608);
+    border-radius: var(--radius);
+    padding: 2rem;
+    border: 1px solid rgba(255,255,255,0.08);
+    height: 100%; /* 🔥 face ca ambele coloane să aibă aceeași înălțime */
+}
+
+.contact-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+}
+
+.contact-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background: radial-gradient(circle at 20% 20%, var(--gold), #8b651f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2b2107;
+    font-size: 1.1rem;
+}
+
+.contact-item h3 {
+    color: var(--white);
+    font-size: 0.95rem;
+}
+
+.contact-item p {
+    font-size: 0.85rem;
+    color: #d4d7e6;
+}
+
+.contact-note {
+    margin-top: 1.5rem;
+    font-size: 0.82rem;
+    color: #c8cada;
+}
+
+/* CARD HARTĂ — versiunea corectată */
+.contact-map-card {
+    background: linear-gradient(145deg, #050608, #0c0f16);
+    border-radius: var(--radius);
+    padding: 2rem; /* uniformizat */
+    border: 1px solid rgba(255,255,255,0.07);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.8);
+}
+
+/* FACE CA IFRAME-UL SĂ OCUPĂ ÎNTREAGA ÎNĂLȚIME */
+.map-embed {
+    border-radius: calc(var(--radius) - 4px);
+    overflow: hidden;
+    height: 100%;     /* 🔥 cheia egalizării */
+    min-height: 100%;
+}
+
+.map-embed iframe {
+    width: 100%;
+    height: 100%; /* 🔥 iframe se întinde complet */
+    border: 0;
+}
+
+/* RESPONSIVE FIX */
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-card,
+    .contact-map-card {
+        height: auto; /* pe mobile revenim la natural */
+    }
+
+    .map-embed {
+        min-height: 380px; /* minim pe mobil */
+        height: auto;
+    }
+}
+
+
+        /* FOOTER */
+        footer {
+            background: #050608;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding: 1.5rem 1.5rem 2.5rem;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #9ca0b3;
+        }
+
+        .footer-logo {
+            height: 200px;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links {
+            margin-top: 0.6rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.78rem;
+        }
+
+        .footer-links a {
+            color: #aeb2c5;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        /* SCROLL TOP */
+        .scroll-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 42px;
+            height: 42px;
+            border-radius: 999px;
+            border: none;
+            background: radial-gradient(circle at 20% 20%, var(--gold), #8b651f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #211707;
+            cursor: pointer;
+            box-shadow: 0 0 18px rgba(212,175,55,0.8);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+            z-index: 999;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            nav {
+                padding-inline: 1rem;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 72px;
+                right: -100%;
+                flex-direction: column;
+                background: rgba(5,6,8,0.98);
+                padding: 1.8rem 1.5rem 2rem;
+                width: 70%;
+                max-width: 320px;
+                height: calc(100vh - 72px);
+                overflow-y: auto;
+                transition: right 0.35s ease;
+                box-shadow: -18px 0 40px rgba(0,0,0,0.9);
+            }
+
+            .nav-links.open {
+                right: 0;
+            }
+
+            .nav-links li {
+                padding-block: 0.4rem;
+            }
+
+            .nav-cta {
+                margin-top: 0.8rem;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                height: auto;
+                padding-top: 6.5rem;
+                padding-bottom: 4.5rem;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-meta {
+                flex-direction: column;
+                gap: 0.4rem;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-card {
+                order: 2;
+            }
+
+            .about-media {
+                order: 1;
+                margin-bottom: 1.8rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .about-card,
+            .contact-info-card,
+            .contact-map-card,
+            .package-card {
+                padding: 1.6rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+            }
+
+            .hero-meta {
+                align-items: flex-start;
+            }
+
+            .gallery-item {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <img src="https://i.ibb.co/YBq5KjPp/logoBuse.jpg" alt="Lusso Detailing by Alex Logo">
+            </div>
+            <div class="preloader-spinner"></div>
+            <div class="preloader-text">Se pregătește luciul...</div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav>
+            <div class="logo-wrapper">
+                <img src="https://i.ibb.co/YBq5KjPp/logoBuse.jpg" alt="Lusso Detailing by Alex Logo" class="logo">
+                <div class="brand-text">
+                    <span>LUSSO DETAILING BY ALEX</span>
+                    <span>Premium Detailing</span>
+                </div>
+            </div>
+
+            <div class="menu-toggle" id="menuToggle" aria-label="Deschide meniul">
+                <span></span><span></span><span></span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active-link">Acasă</a></li>
+                <li><a href="#about">Despre Noi</a></li>
+                <li><a href="#services">Servicii</a></li>
+                <li><a href="#packages">Pachete</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#testimonials">Recenzii</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="#contact" class="nav-cta">
+                        <span>Programează o vizită</span>
+                        <span>➤</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="https://i.ibb.co/tpswfvr9/hero1.jpg" alt="Mașină după detailing premium în Deva">
+            </div>
+            <div class="hero-slide">
+                <img src="https://i.ibb.co/CK2jfT7c/hero2.jpg" alt="Detailing auto profesional Deva">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-kicker">
+                <span>Detaliile fac diferența</span>
+                <span></span>
+            </div>
+            <h1>LUSSO <span class="gold">DETAILING</span> BY ALEX</h1>
+            <p class="hero-subtitle">
+                Atelier de detailing premium în Deva – corecție lac, protecție ceramică, PPF, detailing interior & exterior,
+                recondiționare faruri și tratamente dedicate fiecărui tip de mașină.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-primary">
+                    <span>Rezervă o programare</span>
+                    <span>➤</span>
+                </a>
+                <a href="#services" class="btn-secondary">
+                    <span>Vezi toate serviciile</span>
+                </a>
+            </div>
+            <div class="hero-meta">
+                <div class="hero-meta-item">
+                    <span>Deva</span> Calea Zarandului 59
+                </div>
+                <div class="hero-meta-item">
+                    <span>Focus</span> corecție lac & ceramică
+                </div>
+                <div class="hero-meta-item">
+                    <span>PPF</span> protecție profesională pentru vopsea
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Despre noi</span>
+                <h2>Atelier de detailing premium în Deva</h2>
+                <p>
+                    Lusso Detailing by Alex este un atelier specializat în detailing auto, corecție de lac,
+                    protecție ceramică și PPF, situat pe Calea Zarandului 59, Deva. Fiecare mașină este tratată ca un proiect
+                    individual, cu atenție la detalii și produse profesionale.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <h3>De ce Lusso Detailing by Alex?</h3>
+                    <p>
+                        Lucrăm cu mașini de zi cu zi, dar și cu modele speciale, oferind soluții adaptate stării și nevoilor
+                        fiecărui vehicul. De la simple refresh-uri interioare până la corecții complexe de lac și protecție
+                        pe termen lung, totul este gândit pentru un rezultat de nivel showroom.
+                    </p>
+                    <p>
+                        Folosim proceduri testate, echipamente profesionale și sisteme moderne de iluminare pentru a scoate la
+                        suprafață fiecare detaliu. Clienții noștri revin pentru calitatea lucrării, transparență și seriozitate.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <strong>Produse profesionale</strong>
+                                <p>Soluții dedicate pentru lac, piele, textile, plastice și elemente lucioase.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <strong>Specializați în corecție lac</strong>
+                                <p>Corectăm zgârieturile fine, hologramele și urmele de spălătorie clasică.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <strong>PPF & protecție ceramică</strong>
+                                <p>Protecție avansată pentru zone expuse, faruri și elemente vopsite.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <strong>Recenzii excelente</strong>
+                                <p>Clienți mulțumiți, recomandări și rating maxim pe platformele online.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-media reveal">
+                    <img src="https://i.ibb.co/yncXY0bX/serv3.jpg" alt="Detailing auto în lucru la Lusso Detailing by Alex" class="about-main-img">
+                    <div class="about-badge">
+                        <span></span>
+                        <div>
+                            <strong>Finisaj ca nou</strong><br>
+                            <small>Luciu profund, protecție și curățenie în cele mai mici detalii.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Servicii</span>
+                <h2>Servicii de detailing oferite</h2>
+                <p>
+                    De la curățare și reîmprospătare până la corecție de lac, protecție ceramică și PPF,
+                    acoperim toate etapele necesare pentru a pune în valoare mașina ta.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/yncXY0bX/serv3.jpg" alt="Detailing exterior Deva">
+                        <span class="service-tag">Exterior</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Detailing Exterior</h3>
+                        <p>Spălare și îngrijire completă a caroseriei, cu accent pe protecție și luciu.</p>
+                        <ul>
+                            <li>Spălare manuală în mai multe etape</li>
+                            <li>Decontaminare chimică și mecanică</li>
+                            <li>Curățare jante, anvelope & arcuri roți</li>
+                            <li>Aplicare sealant sau ceară profesională</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/b5yqWK4X/serv2.jpg" alt="Detailing interior Deva">
+                        <span class="service-tag">Interior</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Detailing Interior</h3>
+                        <p>Interior curățat în profunzime, cu accent pe confort, igienă și senzație de nou.</p>
+                        <ul>
+                            <li>Aspirare în detaliu, inclusiv spații greu accesibile</li>
+                            <li>Curățare tapițerie textilă sau piele</li>
+                            <li>Tratament pentru plastice și elemente lucioase</li>
+                            <li>Igienizare cu abur și reîmprospătare miros</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/xSWbcg71/prot.jpg" alt="Protecție ceramică Deva">
+                        <span class="service-tag">Ceramică</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Protecție Ceramică</h3>
+                        <p>Strat de protecție durabil, cu efect hidrofob și luciu intens de durată.</p>
+                        <ul>
+                            <li>Protecție de lungă durată pentru lac</li>
+                            <li>Rezistență sporită la murdărie și micro-zgârieturi</li>
+                            <li>Întreținere mult mai ușoară la spălare</li>
+                            <li>Opțiuni de protecție pentru jante și plastic exterior</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/qMqfyS1b/corectie.jpg" alt="Corecție vopsea Deva">
+                        <span class="service-tag">Corecție</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Corecție Lac & Polish</h3>
+                        <p>Corectarea defectelor din lac și readucerea luciului uniform și profund.</p>
+                        <ul>
+                            <li>Evaluare lac & grosime strat</li>
+                            <li>Polish în 1–3 pași, în funcție de pachet</li>
+                            <li>Reducerea zgârieturilor fine și a swirl-urilor</li>
+                            <li>Finisare cu protecție ceramică sau sealant</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/ZzGSxyPX/serv4.jpg" alt="Folie PPF Deva">
+                        <span class="service-tag">PPF</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>PPF – Paint Protection Film</h3>
+                        <p>Folie de protecție transparentă pentru zonele expuse sau pentru întreaga mașină.</p>
+                        <ul>
+                            <li>Pachete front / full body</li>
+                            <li>Protecție contra ciobiturilor și zgârieturilor</li>
+                            <li>Ideal pentru mașini noi sau recent corectate</li>
+                            <li>Înlăturabilă fără a afecta vopseaua originală</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image-wrap">
+                        <img src="https://i.ibb.co/Xr1cNwwt/serv1.jpg" alt="Recondiționare faruri Deva">
+                        <span class="service-tag">Faruri</span>
+                    </div>
+                    <div class="service-content">
+                        <h3>Recondiționare Faruri</h3>
+                        <p>Restaurare claritate și protecție pentru faruri matuite sau îngălbenite.</p>
+                        <ul>
+                            <li>Corecție mecanică & polisare</li>
+                            <li>Refacerea transparenței și luminozității</li>
+                            <li>Aplicare protecție împotriva oxidării</li>
+                            <li>Opțional, protecție PPF pentru faruri</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Pachete & Prețuri</span>
+                <h2>Pachete orientative de detailing</h2>
+                <p>
+                    Fiecare mașină este evaluată individual, iar prețul final depinde de dimensiune, stare și tipul de
+                    protecție ales. Pachetele de mai jos sunt orientative și pot fi personalizate.
+                </p>
+            </div>
+
+            <div class="packages-grid">
+                <article class="package-card">
+                    <h3>ENTRY DETAIL</h3>
+                    <p class="package-subtitle">Întreținere esențială</p>
+                    <div class="package-price">Preț personalizat <span>/ în funcție de mașină</span></div>
+                    <p class="package-info">Ideal pentru clienții care vor un refresh rapid, dar corect, interior & exterior.</p>
+                    <ul>
+                        <li><span>✓</span>Spălare manuală completă</li>
+                        <li><span>✓</span>Curățare jante & anvelope</li>
+                        <li><span>✓</span>Aspirare interior și portbagaj</li>
+                        <li><span>✓</span>Ștergere bord & plastice</li>
+                        <li><span>✓</span>Curățare geamuri interior/exterior</li>
+                    </ul>
+                    <a href="#contact" class="package-cta">Solicită oferta pentru Entry →</a>
+                </article>
+
+                <article class="package-card featured">
+                    <span class="package-label">Recomandat</span>
+                    <h3>PREMIUM DETAILING</h3>
+                    <p class="package-subtitle">Interior + exterior & protecție</p>
+                    <div class="package-price">Preț personalizat <span>/ după evaluare</span></div>
+                    <p class="package-info">
+                        Pachet complet de detailing, recomandat pentru mașini folosite zilnic sau înainte de vânzare.
+                    </p>
+                    <ul>
+                        <li><span>✓</span>Tot din pachetul Entry</li>
+                        <li><span>✓</span>Decontaminare caroserie</li>
+                        <li><span>✓</span>Curățare tapițerie / piele cu soluții dedicate</li>
+                        <li><span>✓</span>Tratament plastice interior & exterior</li>
+                        <li><span>✓</span>Aplicare protecție de tip sealant sau ceramică entry-level</li>
+                    </ul>
+                    <a href="#contact" class="package-cta">Solicită oferta pentru Premium →</a>
+                </article>
+
+                <article class="package-card">
+                    <h3>CORECȚIE & CERAMICĂ</h3>
+                    <p class="package-subtitle">Maxim de luciu & protecție</p>
+                    <div class="package-price">Preț personalizat <span>/ proiect complet</span></div>
+                    <p class="package-info">
+                        Pachet dedicat pasionaților care vor ca mașina să arate mai bine decât nouă, cu protecție pe termen lung.
+                    </p>
+                    <ul>
+                        <li><span>✓</span>Corecție de lac în mai mulți pași (în funcție de starea vopselei)</li>
+                        <li><span>✓</span>Detalii jante, etrieri și elemente delicate</li>
+                        <li><span>✓</span>Aplicare protecție ceramică pe caroserie</li>
+                        <li><span>✓</span>Opțional protecție ceramică pentru jante și sticlă</li>
+                        <li><span>✓</span>Recomandări de întreținere după lucrare</li>
+                    </ul>
+                    <a href="#contact" class="package-cta">Solicită oferta pentru Corecție & Ceramică →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY - CAROUSEL -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Galerie</span>
+                <h2>Lucrări și rezultate obținute</h2>
+                <p>
+                    O selecție de imagini reprezentative pentru lucrările efectuate: corecție lac, PPF, ceramică,
+                    detailing interior și exterior.
+                </p>
+            </div>
+
+            <div class="gallery-carousel swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/Xr1cNwwt/serv1.jpg" alt="Detailing motor Deva">
+                            <div class="gallery-overlay">
+                                <span>Detaliere compartiment motor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/b5yqWK4X/serv2.jpg" alt="Interior curățat profesional Deva">
+                            <div class="gallery-overlay">
+                                <span>Interior recondiționat și igienizat</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/yncXY0bX/serv3.jpg" alt="Protecție ceramică aplicată Deva">
+                            <div class="gallery-overlay">
+                                <span>Aplicare protecție ceramică multi-layer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/ZzGSxyPX/serv4.jpg" alt="Corecție vopsea auto Deva">
+                            <div class="gallery-overlay">
+                                <span>Corecție lac și polish multi-step</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/vxFGJBSy/prod1.jpg" alt="Luciu caroserie după detailing">
+                            <div class="gallery-overlay">
+                                <span>Luciu de oglindă – finisaj final</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/rRBY8PLd/prod2.jpg" alt="Detalii jante și anvelope Deva">
+                            <div class="gallery-overlay">
+                                <span>Detaliere jante și anvelope</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/m5QzbG7N/prod3.jpg" alt="Interior premium după detailing">
+                            <div class="gallery-overlay">
+                                <span>Interior premium, fără imperfecțiuni</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="gallery-item">
+                            <img src="https://i.ibb.co/jvz5L8Mw/prod4.jpg" alt="Detailing complet auto Deva">
+                            <div class="gallery-overlay">
+                                <span>Detailing complet – interior & exterior</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Recenzii</span>
+                <h2>Ce spun clienții despre Lusso Detailing by Alex</h2>
+            </div>
+
+            <div class="testimonials-wrapper">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        „Mașina mea arată mai bine decât atunci când am cumpărat-o. Am ales pachetul cu corecție de lac,
+                        ceramică și recondiționare faruri, iar rezultatul este spectaculos. Recomand cu încredere!”
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Ionică P.</h4>
+                        <p>VW Passat – Corecție & Ceramică</p>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        „Am făcut polish la faruri și detailing premium pe interior & exterior. Farurile arată ca noi,
+                        iar interiorul este impecabil. Se vede că băieții pun suflet în ceea ce fac.”
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Andrei C.</h4>
+                        <p>Audi A4 – Detailing Premium</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT (CU HARTĂ GOOGLE MAPS) -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <span class="pill">Contact</span>
+                <h2>Programează o sesiune de detailing</h2>
+                <p>
+                    Ne găsești în Deva, pe Calea Zarandului 59. Sună, scrie sau vino direct la locație pentru o discuție și evaluare.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card reveal">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Adresă</h3>
+                            <p>Calea Zarandului 59<br>Deva, județul Hunedoara, România</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Telefon</h3>
+                            <p><a href="tel:+40770146125" style="color:inherit;text-decoration:none;">+40 770 146 125</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:alex_teror001@yahoo.com" style="color:inherit;text-decoration:none;">alex_teror001@yahoo.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h3>Program</h3>
+                            <p>Luni – Vineri: 09:00 – 18:00<br>Sâmbătă: 09:00 – 14:00<br>Duminică: Închis</p>
+                        </div>
+                    </div>
+                    <p class="contact-note">
+                        * Pentru lucrări de corecție lac, ceramică sau PPF recomandăm programarea cu câteva zile înainte,
+                        pentru a putea aloca timpul necesar fiecărui proiect.
+                    </p>
+                </div>
+
+                <div class="contact-map-card reveal">
+                    <div class="map-embed">
+                        <iframe 
+                            src="https://www.google.com/maps?q=Calea+Zarandului+59,+Deva,+Romania,+337265&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <img src="https://i.ibb.co/YBq5KjPp/logoBuse.jpg" alt="Lusso Detailing by Alex Logo" class="footer-logo">
+            <p>Detailing premium în Deva – corecție lac, protecție ceramică, PPF și îngrijire completă pentru mașina ta.</p>
+            <div class="footer-links">
+                <a href="#home">Acasă</a>
+                <a href="#services">Servicii</a>
+                <a href="#packages">Pachete</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p style="margin-top:0.8rem;">&copy; <span id="year"></span> Lusso Detailing by Alex. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+
+    <!-- SCROLL TOP BUTTON -->
+    <button class="scroll-top" id="scrollTop" aria-label="Înapoi sus">↑</button>
+
+    <!-- Swiper JS (pentru carusel galerie) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        // PRELOADER
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                preloader.style.opacity = '0';
+                preloader.style.visibility = 'hidden';
+                setTimeout(() => preloader.remove(), 600);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('header');
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+            const scrollTopBtn = document.getElementById('scrollTop');
+            const heroSlides = document.querySelectorAll('.hero-slide');
+            const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+            const yearSpan = document.getElementById('year');
+
+            // Year
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            // Header scroll + scroll top
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 80) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+
+                if (window.scrollY > 600) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            // Hamburger toggle
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('open');
+            });
+
+            // Smooth scroll with offset + close menu on click
+            navAnchors.forEach(anchor => {
+                anchor.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = anchor.getAttribute('href');
+                    const targetEl = document.querySelector(targetId);
+                    if (targetEl) {
+                        const headerOffset = 80;
+                        const elementPosition = targetEl.getBoundingClientRect().top + window.pageYOffset;
+                        const offsetPosition = elementPosition - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+
+                    // active link state
+                    navAnchors.forEach(a => a.classList.remove('active-link'));
+                    anchor.classList.add('active-link');
+
+                    // close mobile menu
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('open');
+                });
+            });
+
+            // Scroll top
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Hero slider
+            let currentSlide = 0;
+            function showNextSlide() {
+                heroSlides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % heroSlides.length;
+                heroSlides[currentSlide].classList.add('active');
+            }
+            setInterval(showNextSlide, 5500);
+
+            // Intersection Observer for reveal animations
+            const observerOptions = {
+                threshold: 0.18,
+                rootMargin: '0px 0px -60px 0px'
+            };
+
+            const revealElements = [
+                ...document.querySelectorAll('.service-card'),
+                ...document.querySelectorAll('.package-card'),
+                ...document.querySelectorAll('.gallery-item'),
+                ...document.querySelectorAll('.testimonial'),
+                ...document.querySelectorAll('.reveal')
+            ];
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            revealElements.forEach(el => observer.observe(el));
+
+            // Swiper Gallery Carousel
+            const gallerySwiper = new Swiper('.gallery-carousel', {
+                loop: true,
+                speed: 700,
+                spaceBetween: 24,
+                centeredSlides: true,
+                autoplay: {
+                    delay: 4000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    0: {
+                        slidesPerView: 1,
+                    },
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+        });
+    </script>
+
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    function equalizeContactHeight() {
+        const infoCard = document.querySelector(".contact-info-card");
+        const mapEmbed = document.querySelector(".map-embed");
+
+        if (!infoCard || !mapEmbed) return;
+
+        // Pe mobil — harta = înălțimea cardului info
+        if (window.innerWidth <= 900) {
+            mapEmbed.style.height = infoCard.offsetHeight + "px";
+        } else {
+            // Pe desktop revenim la înălțimea normală
+            mapEmbed.style.height = "100%";
+        }
+    }
+
+    equalizeContactHeight();
+    window.addEventListener("resize", equalizeContactHeight);
+});
+</script>
+
+</body>
+</html>
